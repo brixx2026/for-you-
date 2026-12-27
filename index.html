@@ -45,7 +45,7 @@ h2{margin:16px 0 8px}
 button{margin-top:8px}
 #locked{min-height:90vh;display:flex;flex-direction:column;justify-content:center}
 #locked[hidden]{display:none}
-#gift:has(#inside[hidden]){min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#gift:not([hidden]):has(#inside[hidden]){min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
 .bouquet{display:block}
 .gallery{display:flex;flex-wrap:wrap;gap:10px}
 .gallery figure{flex:1 1 40%;margin:0}
